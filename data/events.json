@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T15:22:16Z",
-    "lastRunLabel": "Dec 2, 2026 · 6:55am PT",
+    "generatedAt": "2026-12-03T15:21:22Z",
+    "lastRunLabel": "Dec 3, 2026 · 6:52am PT",
     "source": "SF AI Event Search digest (artifact DB)",
     "eventCount": 255,
-    "newCount": 2,
+    "newCount": 0,
     "datedCount": 207,
-    "pastCount": 143,
-    "summary": "2 new today: Sleigh the Backlog (Vercel × Factory agent hackathon, Dec 13, 475 Brannan St, 3/5) and [SF] AI Builder Tour with Bluehost (Dec 9, The Avalon, 2/5 — hands-on but a Bluehost vendor roadshow). HONEST READ: another verification-heavy run. Meetup iCals were MIXED again — Hacker Dojo's iCal served a STALE Nov-1 cache today (no fresh Hacker Dojo pull), and ODSC / Oakland / Noisebridge served stale OCTOBER caches while SF Conversational AI returned EMPTY; only AI Builders & Learners (Dec 22 book club) and Frontier Tech/Voxel51 (Dec 10 online) returned current in-window VEVENTs, both already tracked. Wiki3 'Own Your Own AI' (your 5/5 GOLD STANDARD) is STILL unconfirmed — checked the Meetup series page + four Luma slugs this run (9q5jgqax=Oct 28, 4xv0gno9=Sep 30, 0mgzwatq=Jul 22, jbh63nxa=Sep 30) plus the luma.com/Wiki3 calendar, ALL past / no upcoming edition anywhere. TRAPS AVOIDED (verified past/dateless/duplicate, NOT added): 'MomenTUM Hackathon' on foundercal is the SAME event as the TUM.ai SF Hackathon already tracked (Dec 5-6, Antler SF — 'Momentum = Mass × Velocity' is its tagline, not a new event); Build Your Own LLM Full-Day Workshop (ergd4mn5, May 2 2026, past); all Wiki3 slugs; and the own-your-AI watch list (ClawMax SF, Whitepaper Local AI, ClawCamp Sovereign AI, Vibe Nights) all STILL dateless. SKIPPED two P26 accelerator demo days (AI Build Lab For Founders Dec 2 / NYU; Small Business AI Builder Dec 3 / Automattic) as cohort-gated showcases. HOUSEKEEPING: flipped yesterday's 1 new (SF × MIT Jan 23) to seen; Nov 27-Dec 1 events now past (incl. Train LLMs to Beat Frontier Models, Software Projects with AI) left in place (prune is size-based; 120 events). THIS WEEK (Dec 2-8): Dec 2 (today) — Build & Chill Jam (Hacker Dojo) + Stoneleap Game Jam. Dec 3 — Punk Software Hack Night: AI for Consumer Rights (Imbue, 4/5) + AI Tinkerers Agent Infra Night + Antler After Dark Voice + Voice AI Happy Hour (Hacker Dojo). Dec 4 — Hacker's Book Club + AI Demo Night (Devnovate) + GTM Demo Night + super{set} Hackathon. Dec 5 — big cluster: Hackallax, Fly Brain & Tiny Machines, Constants × Party, Apart Threat-Modelling, SF Claude × Release Before Ready, TUM.ai/MomenTUM, Rex Sapiens, ITCHATHON, Rime Prism, Mango Hacks. Dec 6 — Breaking Models S6 (Hacker Dojo). Dec 8 — HackwithBay 5.0, Claude × Apify Holiday Build Day, AI Tinkerers Cybersecurity, Agentic AI Year in Review, RLHF Book Club, AI Artists.",
+    "pastCount": 145,
+    "summary": "Nothing new today. Another verification-heavy run — all sources swept; every candidate resolved to already-tracked, past, dateless, or duplicate. Meetup iCals MIXED again: Hacker Dojo served a STALE Nov-1 cache (latest VEVENT Nov 1, Wiki3 Oct 28), ODSC / Oakland claude-code / noisebridge served OCTOBER caches, and SF Conversational AI returned EMPTY; only AI Builders & Learners (Dec 22 book club) and Frontier Tech/Voxel51 (Dec 10 online) returned current in-window VEVENTs, both already tracked. foundercal swept FRESH (17 in-window events through Dec 18 + Jan 12/23, nothing Jan 24–Mar 3) — ALL already tracked or correctly skipped; confirmed + updated Sapiens/Rex Sapiens venue (The 529 Club, hosted by Entrepreneurs First). Wiki3 'Own Your Own AI' (your 5/5 GOLD STANDARD) is STILL unconfirmed — re-checked luma.com/Wiki3 (no upcoming events shown) + slug csc4m1gt (Aug 5, past); earlier slugs all past; no upcoming edition posted anywhere. TRAPS AVOIDED (verified past/dateless/duplicate, NOT added): luma 7lww915n (AI Agents & MCP Hardware Hackathon, Jan 10–11 2026 — PAST), qp0t420z (Build Together: AI Hackathon — past), BETAhackathon (Frontier Tower — past), ftchack-sf-2026 (Funding the Commons — dateless/reg closed), wd7adqa4 (Open Source AI Hackathon: Meet Dobby — dateless/reg closed, own-your-AI — on watch), csc4m1gt (Wiki3 Aug 5 past), and 'MomenTUM Hackathon' on foundercal = the SAME event as the TUM.ai SF Hackathon already tracked (Dec 5–6, Antler SF — 'Momentum = Mass × Velocity' is its tagline). SKIPPED P26 accelerator demo day (Small Business AI Builder Dec 3 / Automattic) as cohort-gated. HOUSEKEEPING: flipped yesterday's 2 new (Sleigh the Backlog, AI Builder Tour w/ Bluehost) to seen; Dec 1–2 events now past (Train LLMs to Beat Frontier Models, Software Projects with AI, Stoneleap Game Jam, Build & Chill Dec 2) left in place (prune is size-based; 120 events). THIS WEEK (Dec 3–9): Dec 3 (today) — Punk Software Hack Night: AI for Consumer Rights (Imbue, 4/5) + AI Tinkerers Agent Infra Night + Antler After Dark Voice + Voice AI Happy Hour (Hacker Dojo). Dec 4 — Hacker's Book Club + AI Demo Night (Devnovate) + GTM Demo Night + super{set} Hackathon. Dec 5 — big cluster: Hackallax, Fly Brain & Tiny Machines, Constants × Party, Apart Threat-Modelling, SF Claude × Release Before Ready, TUM.ai, Rex Sapiens (The 529 Club), ITCHATHON, Rime Prism, Mango Hacks. Dec 6 — Breaking Models S6 (Hacker Dojo). Dec 8 — HackwithBay 5.0, Claude × Apify Holiday Build Day, AI Tinkerers Cybersecurity, Agentic AI Year in Review, RLHF Book Club, AI Artists. Dec 9 — Own Your AI Model Factory + Codex Community Hack Night + Build & Chill (Hacker Dojo) + AI Builder Tour w/ Bluehost.",
     "gaps": [
-      "Meetup iCal MIXED again: Hacker Dojo's iCal served a STALE Nov-1 cache today (no fresh Hacker Dojo confirmation this run). ODSC, Oakland claude-code-enthusiasts, and noisebridge all served stale OCTOBER caches; sf-conversational-ai returned EMPTY today. Only ai-builders-and-learners-sf (Dec 22 book club) and san-francisco-frontier-tech/Voxel51 (Dec 10 online) returned current in-window VEVENTs — both already in the DB. Yesterday's Hacker Dojo additions (Breaking Models S6 Dec 6, Voice AI Happy Hour Dec 3, AI Artists Dec 8, Build & Chill Dec 2) have real URLs and carry forward.",
-      "Wiki3 'Own Your Own AI' (Hacker Dojo) — YOUR 5/5 GOLD STANDARD — STILL unconfirmed. Checked the Meetup series page (ngrgbvyjcmbnc = Sep 30 past) AND four Luma slugs this run (9q5jgqax=Oct 28, 4xv0gno9=Sep 30, 0mgzwatq=Jul 22, jbh63nxa=Sep 30 — all PAST) plus the luma.com/Wiki3 calendar (no upcoming shown). No upcoming edition posted anywhere. On watch.",
-      "Own-your-AI watch list surfaced only PAST/dateless again: ClawMax SF Build Night (clawmax-build-night-1, still no date — only agenda times 4:30-8:45pm), Whitepaper Local AI (pkv2g6un, no date), ClawCamp Sovereign AI (hx7ywmxp, no date — only 6-9pm times), Vibe Code Nights / Vibe Night Demos (Past/full), plus zf1cgtgu (Local AI Workshop) / r8ft63zq (Private ChatGPT) / dlxm84lo (Guided Build Night) resurfaced via search (dateless/past). All on watch.",
-      "FABRICATION TRAPS AVOIDED this run — verified past/dateless/duplicate, NOT added: 'MomenTUM Hackathon' (foundercal momentum-hackathon-yvtuOWkdobCh1RH) is the SAME event as the TUM.ai SF Hackathon already tracked (Dec 5-6, Antler SF — 'Momentum = Mass × Velocity' is its tagline, hosted by TUM.ai); Build Your Own LLM Full-Day Workshop (ergd4mn5, May 2 2026, PAST); all Wiki3 'Own Your Own AI' Luma slugs (past). Cross-checked each page's status/URL-date.",
-      "foundercal swept FRESH (dense through Dec 18, then Jan 12 + Jan 23; nothing shown Feb-Mar). Added 2 new SF events: Sleigh the Backlog (Vercel × Factory, Dec 13) and [SF] AI Builder Tour with Bluehost (Dec 9, vendor roadshow, 2/5). SKIPPED two P26 accelerator demo days (AI Build Lab For Founders Dec 2 / NYU; Small Business AI Builder Dec 3 / Automattic) as cohort-gated showcases.",
-      "ushackathons.com/hackathons/san-francisco UNREACHABLE again (robots.txt could not be read) — repeat gap. Backstopped by foundercal + AI Tinkerers + Cerebral Valley; prior sweep's 26 in-window events all still tracked. Retry next run.",
-      "AI Tinkerers SF reconfirmed Dec 3 / Dec 4 / Dec 8 (all tracked); the 'Show 1 more event' item did NOT resolve to a new in-window event this run (offset fetch surfaced only past 2024-2025 events). Retry next run.",
-      "Voxel51: still no in-person SF Bay Area events — new in-person Physical AI workshops are Sacramento (Jan 25), LA (Jan 27), San Diego (Jan 28), all out of area. Online series tracked (Dec 10, Jan 13/14/21/27).",
-      "Cerebral Valley: only Hackallax (Dec 5, tracked) + a non-AI Shack15 holiday party this run. Founders Inc / nighthack showed only a dateless/past 'Night Hack'. comfy.org / South Park Commons / Frontier Tower direct not swept this run — retry next run.",
-      "February-March still genuinely sparse this far out — latest confirmable coverage is DeveloperWeek 2027 (Jan 25-Feb 11) plus the late-Jan cluster (Voxel51 online Jan 13/14/21/27, OffScript HS Jan 30, Agents & APIs Jan 29, Earth Hacks Jan 23, SF×MIT Jan 23, AI Agent + Company Brain Jan 12, Monthly AI Forum Jan 26). Aggregators thin after late January. Facebook-hosted events out of scope."
+      "Meetup iCals MIXED again: Hacker Dojo's iCal served a STALE Nov-1 cache today (latest VEVENT Nov 1; Wiki3 shows only Oct 28 — no fresh Hacker Dojo confirmation this run). ODSC, Oakland claude-code-enthusiasts, and noisebridge all served stale OCTOBER caches; sf-conversational-ai returned EMPTY again. Only ai-builders-and-learners-sf (Dec 22 book club) and san-francisco-frontier-tech/Voxel51 (Dec 10 online) returned current in-window VEVENTs — both already in the DB. Yesterday's Hacker Dojo additions (Breaking Models S6 Dec 6, Voice AI Happy Hour Dec 3, AI Artists Dec 8, Build & Chill Dec 2/9) have real URLs and carry forward.",
+      "Wiki3 'Own Your Own AI' (Hacker Dojo) — YOUR 5/5 GOLD STANDARD — STILL unconfirmed. This run re-checked luma.com/Wiki3 (no upcoming events shown, 0 pending) and slug csc4m1gt (Aug 5 2026, PAST); earlier slugs (9q5jgqax, 4xv0gno9, 0mgzwatq, jbh63nxa) all past; the Meetup iCal shows only the Oct 28 edition. No upcoming edition posted anywhere. On watch.",
+      "AI Tinkerers SF 'Show 1 more event' / pagination truncation resolved to NOTHING new beyond Dec 8 this run (the offset fetch surfaced only 2025 past events plus the Dec 3 item). Dec 3 (Agent Infra Night), Dec 4 (GTM Demo Night), Dec 8 (Cybersecurity, Pier 39) all tracked. Retry next run.",
+      "Vibe Coding Nights / Vibe Night Demos — still no new dated edition (#31+). luma.com/vibe-code-nights shows only a past 'Community Only' edition; luma.com/sfvibehouse #30 full/dateless. On watch, 5/5 when a date appears.",
+      "FABRICATION TRAPS AVOIDED this run (verified past/dateless/duplicate, NOT added): luma.com/7lww915n (AI Agents & MCP Hardware Hackathon, Jan 10–11 2026 — PAST); luma.com/qp0t420z (Build Together: AI Hackathon — Past Event); luma.com/BETAhackathon (Frontier Tower 8-hr sprint — Past Event); luma.com/ftchack-sf-2026 (Funding the Commons SF — dateless, registration closed); luma.com/csc4m1gt (Wiki3 — Aug 5 past); 'MomenTUM Hackathon' (foundercal) = the SAME event as the TUM.ai SF Hackathon already tracked (Dec 5–6, Antler SF). Cross-checked each page's status/URL-date.",
+      "foundercal swept FRESH (17 in-window events, dense through Dec 18, then Jan 12 + Jan 23; nothing Jan 24–Mar 3). ALL already tracked or correctly skipped — no genuinely new events. CONFIRMED + updated Rex Sapiens venue (The 529 Club; Entrepreneurs First). Still skipping P26 accelerator demo day (Small Business AI Builder Dec 3 / Automattic) as cohort-gated.",
+      "ushackathons.com/hackathons/san-francisco UNREACHABLE again (robots.txt could not be read) — repeat gap. Backstopped by foundercal + AI Tinkerers + Cerebral Valley + garysguide; prior sweeps' in-window events all still tracked. Retry next run.",
+      "Cerebral Valley: only Hackallax (Dec 5, tracked) + a non-AI Shack15 holiday party this run. garysguide SF calendar: only a Feb/Mar 2026 past OpenClaw hack night. Founders Inc / nighthack / South Park Commons / comfy.org not swept this run — retry next run.",
+      "Own-your-AI watch list surfaced only PAST/dateless again: ClawMax SF Build Night (clawmax-build-night-1, still no date — only 4:30–8:45pm agenda), Whitepaper Local AI (pkv2g6un, no date), ClawCamp Sovereign AI (hx7ywmxp, no date — only 6–9pm), plus NEW this run: Open Source AI Hackathon 'Meet Dobby' (luma wd7adqa4, dateless/reg closed, community-owned open model). All on watch.",
+      "February–March 2027 still genuinely sparse this far out — latest confirmable coverage is DeveloperWeek 2027 (Jan 25–Feb 11) plus the late-Jan cluster (Voxel51 online Jan 13/14/21/27, OffScript HS Jan 30, Agents & APIs Jan 29, Earth Hacks Jan 23, SF×MIT Jan 23, AI Agent + Company Brain Jan 12, Monthly AI Forum Jan 26). Aggregators thin after late January. Facebook-hosted events out of scope."
     ],
     "tracked": [
       {
@@ -5196,14 +5196,14 @@
       "dateDisplay": "Dec 5",
       "distanceNote": "",
       "endTime": null,
-      "fit": "A free in-person SF hackathon with a large builder crowd — the format you like — though the theme ('human intelligence') is vague and not own-your-AI. Verify.",
+      "fit": "A free in-person SF hackathon with a large builder crowd — the format you like — though the theme ('human intelligence') is vague and not own-your-AI. Venue now confirmed (The 529 Club; hosted by Entrepreneurs First) via foundercal.",
       "membership": "None stated",
       "name": "Rex Sapiens: A Hackathon for Human Intelligence",
       "needsVerification": false,
       "price": "Free ($1K prize)",
       "score": 2,
       "setting": "in-person",
-      "source": "ushackathons",
+      "source": "ushackathons / foundercal (Entrepreneurs First)",
       "startTime": null,
       "status": "seen",
       "tags": [
@@ -5217,7 +5217,7 @@
       ],
       "tz": "PT",
       "url": "https://ushackathons.com/events/sapiens-a-hackathon-for-human-intelligence",
-      "venue": "San Francisco (venue TBC)",
+      "venue": "The 529 Club",
       "id": "rex-sapiens-hackathon"
     },
     {
@@ -5583,7 +5583,7 @@
       "setting": "in-person",
       "source": "foundercal / Silicon Valley Enterprise AI",
       "startTime": "9:00 AM",
-      "status": "new",
+      "status": "seen",
       "tags": [
         "🛠️ build",
         "🎤 demo",
@@ -5895,7 +5895,7 @@
       "setting": "in-person",
       "source": "foundercal / Vercel × Factory",
       "startTime": "10:00 AM",
-      "status": "new",
+      "status": "seen",
       "tags": [
         "🦾 hackathon",
         "🛠️ build",
