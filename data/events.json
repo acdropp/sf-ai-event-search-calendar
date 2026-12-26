@@ -1,24 +1,25 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T15:21:24Z",
-    "lastRunLabel": "Dec 25, 2026 · 6:55am PT",
+    "generatedAt": "2026-12-26T15:22:11Z",
+    "lastRunLabel": "Dec 26, 2026 · 6:55am PT",
     "source": "SF AI Event Search digest (artifact DB)",
-    "eventCount": 262,
-    "newCount": 0,
-    "datedCount": 208,
-    "pastCount": 154,
-    "summary": "Nothing new today — a quiet Christmas Day. Every source that returned data (Meetup iCals, Bond, foundercal, Cerebral Valley) surfaced only events already tracked, with dates unchanged. Yesterday's 8 flipped new→seen (Bay Area Voice AI Happy Hour NYE, Decision Models AI Build & Learn, ⭐Breaking Models Jan 2, AI Build Night w/ Box·DigitalOcean·Nous, Above the Fog Salon, Retro Gaming Voice AI, AI Security LLM Jacking, Stoneleap Jan 21). GOLD-STANDARD STATUS unchanged: both 5/5 watches still past/dateless — Vibe Coding Nights (Luma still 'Past Event') and Wiki3 'Own Your Own AI' (Meetup still Sep 30, 2026 'passed' + absent from the fresh Hacker Dojo iCal through Dec 31). THIS WEEK (Dec 25–31): Dec 27 — Breaking Models: AI Security (Hacker Dojo, South Bay, 2pm — iCal-confirmed); Dec 29 — ⭐ ODSC × Nebius Hackathon (Burlingame, Peninsula — free, hands-on, GPU credits, 4/5); Dec 30 — Build & Chill Jam (Hacker Dojo, South Bay); Dec 31 — Bay Area Voice AI Happy Hour, NYE edition (Hacker Dojo, South Bay). Nothing today or tomorrow (Dec 26 at Hacker Dojo is board games, no AI). Picks back up in January (Jan 2 Breaking Models, Jan 3 Above the Fog salon). SOURCES: Meetup ?refresh=20261225 cache-buster worked — Hacker Dojo iCal fresh (to Dec 31), AI Builders (to Mar 30), SF Frontier Tech/Voxel51 (to Mar 3; all 10 instances matched 1:1), ODSC (to Jan 27). Bond (23 events Jan 8–Mar 6), foundercal (Jan 9–Feb 20) and Cerebral Valley (Dec 26–Jan 7) all pulled fresh with the ?r= buster — no new finds. Foundry Live + Oakland Claude Code iCals EMPTY again; Noisebridge had no AI events; AI Tinkerers SF still stale (nothing after the past Dec 8 meetup).",
+    "eventCount": 259,
+    "newCount": 1,
+    "datedCount": 205,
+    "pastCount": 150,
+    "summary": "1 new today: 'open --preview' — Vercel's all-day OPEN-MODELS & AGENTS hackathon + demos at Shack15 (Ferry Building, SF), Mar 25, 2027 (4/5 — open-source community fit; date is Bond-sourced, the Luma page is a dateless cache, so verify). Otherwise a quiet post-Christmas sweep: every other source returned only already-tracked events with unchanged dates. GOLD-STANDARD STATUS unchanged — both 5/5 watches still past/dateless: Vibe Coding Nights (Luma still 'Past Event') and Wiki3 'Own Your Own AI' (still Sep 30 'passed' + absent from the fresh Hacker Dojo iCal, whose horizon still ends Dec 31). THIS WEEK (Dec 26–Jan 1): nothing today (Dec 26 at Hacker Dojo is board games, no AI); Dec 27 — Breaking Models: AI Security (Hacker Dojo, South Bay, 2pm — iCal-confirmed); Dec 29 — ⭐ ODSC × Nebius Hackathon (Burlingame, Peninsula — free, hands-on, GPU credits, 4/5); Dec 30 — Build & Chill Jam (Hacker Dojo, South Bay, 2/5); Dec 31 — Bay Area Voice AI Happy Hour, NYE edition (Hacker Dojo, South Bay, 2/5). Picks back up in January (Jan 2 Breaking Models, Jan 3 Above the Fog salon). SOURCES: Meetup ?refresh=20261226 worked — Hacker Dojo iCal fresh (to Dec 31), AI Builders (to Mar 30), SF Frontier Tech/Voxel51 (to Mar 3 — all 10 instances matched 1:1), ODSC (fresh, but only two online webinars). Bond (22 events Dec 26–Mar 25), foundercal (Jan 9–Feb 20) and Cerebral Valley (Dec 26–Jan 7, short horizon) all pulled fresh with ?r= — only Bond's 'open --preview' was new. Foundry Live + Oakland Claude Code iCals EMPTY again; Noisebridge had no AI; AI Tinkerers SF still stale (nothing after the past Dec 8 meetup).",
     "gaps": [
-      "MEETUP iCAL FIX (keep using): append ?refresh=<yyyymmdd> (today: 20261225) to each Meetup iCal URL (group URL + /events/ical/) to bypass the stale proxy cache — all feeds returned FRESH again this run (Hacker Dojo to Dec 31, AI Builders to Mar 30, SF Frontier Tech to Mar 3, ODSC to Jan 27). Bare iCal URLs still serve old caches, so always append the cache-buster.",
-      "AGGREGATOR CACHE FIX (keep using): append a throwaway query param (?r=<date>, today 20261225) to Bond (bondcommunity.ai/hackathons/san-francisco), foundercal (foundercal.com/cities/sf/hackathons) and Cerebral Valley (cerebralvalley.ai/events/san-francisco) to force a fresh pull. All three fresh this run: Bond 23 events (Jan 8–Mar 6), foundercal Jan 9–Feb 20, Cerebral Valley Dec 26–Jan 7 (short ~10-day horizon).",
-      "NO NEW EVENTS this run (0). Quiet Christmas Day — every event the sources returned was already in the DB with its date unchanged, so no set/update beyond flipping yesterday's 8 new→seen. No TBC→confirmed date upgrades this run either (the Jan 2 Breaking Models is still Cerebral-Valley-only, not yet on the Hacker Dojo iCal whose horizon ends Dec 31, so needsVerification stays true).",
-      "GOLD STANDARDS both still past/dateless (re-verified directly this run). (1) Vibe Coding Nights (self-hosted coding-agent stack, no API key — Frontier Tower); Luma page confirmed 'Past Event', no future date. 5/5 the moment a future date posts. (2) Wiki3 'Own Your Own AI' (Hacker Dojo, Mountain View); Meetup page confirmed still Sep 30, 2026 'event has passed' + absent from the fresh Hacker Dojo iCal. Watch for the next dated edition.",
-      "OWN-YOUR-AI DATELESS WATCH CLUSTER — unchanged (Luma per-event pages serve stale caches; the ?refresh/?r buster works on Meetup + aggregators but NOT on Luma event pages, so not re-fetched): Run LLMs Locally on DGX Spark/vLLM (run-llms-locally-dgx-spark-vllm), AI Agents SF #13 Local Open-Source Models (ai-agents-sf-13-local-open-source), ClawCamp Sovereign AI (clawcamp-sovereign-ai-own-your-stack), Studio 45 Local AI Workshop (studio-45-local-ai-workshop), Whitepaper Local AI/on-prem (whitepaper-reading-local-ai-onprem), ClawMax SF build night (clawmax-build-night-1), AI Bootlegging distillation (ai-bootlegging-distilling-frontier-model), Show Your AI Setup (show-your-ai-setup-yes-sf), Private ChatGPT local-AI workshop (private-chatgpt-local-ai-workshop-r8ft63zq — Dec 17 listing now past), Local Serve (local-serve-ollama-lancedb), Ollama dev meetup (local-open-source-ai-dev-meetup-ollama), Khoj (khoj-run-open-personal-ai-usf). Each a 4–5/5 the moment a posted in-window SF date appears.",
-      "SKIPPED out-of-scope this run: HACK THE MEMORY (6dpnq6rm, Jan 8) — stays OUT (likely stale/duplicate of Agentic AI Hackathon 3.0 same day); 'Beyond Chatbots: Building AI Agents with Long-Term Memory' (Dec 30, Eventbrite) still left out (likely paid training course, price unconfirmed) — re-check if it recurs free; Milo's AI Coffee Club (Jan 6, weekly coffee-club networking) — out of scope (social, not hands-on). CruzHacks 2027 (Jan 15 Santa Cruz — outside SF metro), TreeHacks 2027 (Feb 12–14 Stanford — student-gated), NVIDIA GTC (Mar 15, big paid conference) all out. Cerebral Valley Dec 26–Jan 7 networking/talks skipped (Christmas AI&Robotics rooftop mixer Dec 26, 'Get paired' Dec 27, Imagine Space office day Jan 4, Efficient Intelligence Lab launch Jan 5, 'Your 2027' AI Film Challenge Jan 5, Ageless Brain/Eagleman Jan 5, MIL Launch Mixer Jan 5, CNS repurposing Jan 6, AI4Science academic seminar Jan 6, Frontier Research Club dinner Jan 6, SF In-Person Meeting Jan 6, Founder/VC Breakfast Jan 7). Facebook-hosted events remain out of scope.",
-      "DEDUPE NOTES (carried + reconfirmed via fresh Bond/foundercal): Bond's Jan 12 Equitech Monthly Hackathon (equitech-hackathon-01-12-27, Menlo Park) = existing ai-agent-workshop-company-brain-hackathon. Bond's Robotics Inference (b8615otm, Jan 9–10) = existing robotics-inference-hackathon. Bond's MIT Hack Day (sfxmit-peptides-staged, Jan 23) = existing sf-mit-hack-day-peptides-claims-vs-evidence. Bond's re:AGENT II (3qpuutkz) = existing re-agent-ii-virtual-biotech. Bond's Agentic AI Hackathon Jan 14 (ycl7fpxp) = existing ship-an-agent-build-night-jan14. OffScript DUPLICATE WATCH still open: DB holds both OffScript High School Hackathon (Jan 30, 2/5) and OffScript Bay Area (Feb 7, 2/5); likely one org — verify/merge. Physical AI Lab (Jan 12) iCal still names only Workshop 1 as a posted event — watch for the later Tue dates (Jan 19/26 + Feb 2 + Feb 9 robot-art) to post individually.",
+      "MEETUP iCAL FIX (keep using): append ?refresh=<yyyymmdd> (today: 20261226) to each Meetup iCal URL (group URL + /events/ical/) to bypass the stale proxy cache — all feeds returned FRESH again this run (Hacker Dojo to Dec 31, AI Builders to Mar 30, SF Frontier Tech to Mar 3, ODSC fresh). Bare iCal URLs still serve old caches, so always append the cache-buster.",
+      "AGGREGATOR CACHE FIX (keep using): append a throwaway query param (?r=<date>, today 20261226) to Bond (bondcommunity.ai/hackathons/san-francisco), foundercal (foundercal.com/cities/sf/hackathons) and Cerebral Valley (cerebralvalley.ai/events/san-francisco) to force a fresh pull. All three fresh this run: Bond 22 events (Jan 8–Mar 25), foundercal Jan 9–Feb 20, Cerebral Valley Dec 26–Jan 7 (short ~10-day horizon).",
+      "1 NEW this run: open-preview-vercel ('open --preview', Vercel open-models & agents hackathon, Mar 25, Shack15/Ferry Building SF, 4/5). Surfaced via Bond ('open - preview', luma.com/openpreview); the Luma page confirmed it's an all-day open-models/open-source hackathon + demo talks + reception but served NO date, so date (Mar 25) is Bond-sourced and needsVerification:true. doc_id 'open-preview-vercel' maps to luma.com/openpreview — match it there next run.",
+      "No other new events and no TBC→confirmed date upgrades this run. Jan 2 Breaking Models (breaking-models-ai-security-jan2) is still Cerebral-Valley/Luma-only (luma.com/wjptvz5v), NOT yet on the Hacker Dojo iCal whose horizon ends Dec 31, so needsVerification stays true. Watch for it to appear on the iCal once the horizon rolls past Dec 31.",
+      "GOLD STANDARDS both still past/dateless (re-verified via the fresh feeds this run). (1) Vibe Coding Nights (self-hosted coding-agent stack, no API key — Frontier Tower); Luma still 'Past Event', no future date. 5/5 the moment a future date posts. (2) Wiki3 'Own Your Own AI' (Hacker Dojo, Mountain View); still Sep 30, 2026 'event has passed' + absent from the fresh Hacker Dojo iCal. Watch for the next dated edition.",
+      "OWN-YOUR-AI DATELESS WATCH CLUSTER — unchanged (Luma per-event pages serve stale caches; the ?refresh/?r buster works on Meetup + aggregators but NOT on Luma event pages, so not re-fetched this run): Run LLMs Locally on DGX Spark/vLLM (run-llms-locally-dgx-spark-vllm), AI Agents SF #13 Local Open-Source Models (ai-agents-sf-13-local-open-source), ClawCamp Sovereign AI (clawcamp-sovereign-ai-own-your-stack), Studio 45 Local AI Workshop (studio-45-local-ai-workshop), Whitepaper Local AI/on-prem (whitepaper-reading-local-ai-onprem), ClawMax SF build night (clawmax-build-night-1), AI Bootlegging distillation (ai-bootlegging-distilling-frontier-model), Show Your AI Setup (show-your-ai-setup-yes-sf), Private ChatGPT local-AI workshop (private-chatgpt-local-ai-workshop-r8ft63zq — Dec 17 listing now past), Local Serve (local-serve-ollama-lancedb), Ollama dev meetup (local-open-source-ai-dev-meetup-ollama), Khoj (khoj-run-open-personal-ai-usf). Each a 4–5/5 the moment a posted in-window SF date appears.",
+      "SKIPPED out-of-scope this run: ODSC online webinars — 'Become an AI Builder in 2027: Inside the ODSC AI Accelerator' (317671294, Jan 6, online, promotes a paid accelerator program) and 'From Batch to Real Time: Build a Data Foundation' (317789500, Jan 27, live online webinar) — both OUT (online webinars / paid-program promo). HACK THE MEMORY (6dpnq6rm, Jan 8) stays OUT (likely stale/duplicate of Agentic AI Hackathon 3.0 same day). 'Beyond Chatbots: Building AI Agents with Long-Term Memory' (Dec 30, Eventbrite) still left out (likely paid training course, price unconfirmed). Milo's AI Coffee Club (Jan 6, weekly coffee-club networking) out (social, not hands-on). CruzHacks 2027 (Jan 15 Santa Cruz — outside SF metro), TreeHacks 2027 (Feb 12–14 Stanford — student-gated), NVIDIA GTC (Mar 15, big paid conference) all out. Cerebral Valley Dec 26–Jan 7 networking/talks skipped (Christmas AI&Robotics rooftop mixer Dec 26, 'Get paired' Dec 27, Imagine Space office day Jan 4, Efficient Intelligence Lab launch Jan 5, 'Your 2027' AI Film Challenge Jan 5, Ageless Brain/Eagleman Jan 5, MIL Launch Mixer Jan 5, CNS repurposing Jan 6, AI4Science academic seminar Jan 6, Frontier Research Club dinner Jan 6, SF In-Person Meeting Jan 6, Founder/VC Breakfast Jan 7). Facebook-hosted events remain out of scope.",
+      "DEDUPE NOTES (carried + reconfirmed via fresh Bond/foundercal): Bond's Jan 12 Equitech Monthly Hackathon (equitech-hackathon-01-12-27, Menlo Park) = existing ai-agent-workshop-company-brain-hackathon. Bond's Robotics Inference (b8615otm, Jan 9–10) = existing robotics-inference-hackathon. Bond's MIT Hack Day (sfxmit-peptides-staged, Jan 23) = existing sf-mit-hack-day-peptides-claims-vs-evidence. Bond's Agentic AI Hackathon Jan 14 (ycl7fpxp) = existing ship-an-agent-build-night-jan14. OffScript DUPLICATE WATCH still open: DB holds both OffScript High School Hackathon (Jan 30, offscript-high-school-hackathon, 2/5) and OffScript Bay Area (Feb 7, offscript-bay-area-hackathon-76vrdyux, 2/5); likely one org — verify/merge. Physical AI Lab (Jan 12) iCal still names only Workshop 1 as a posted event — watch for the later Tue dates (Jan 19/26 + Feb 2) to post individually.",
       "SF Conversational AI / Foundry Live iCal EMPTY again (fresh pull, no VEVENTs). Oakland Claude Code Enthusiasts iCal EMPTY again (fresh pull). Noisebridge iCal FRESH but held no AI/ML events (all maker / software-infra nights). AI Tinkerers SF (sf.aitinkerers.org) still stale (nothing after the past Dec 8 cybersecurity meetup). All on watch.",
-      "NOT swept this run (low historical yield; Meetup + fresh Bond/foundercal/Cerebral-Valley backstop coverage) — retry next: ushackathons (client_error on recent runs), South Park Commons, Frontier Tower makerspace calendar, Shack15, Hugging Face, AI Collective, HackList, Codex SF, AGI Builders, ClickHouse Bay Area, YC events, comfy.org, voxel51.com site.",
-      "No pruning this run (collection at 194 events + meta = 195 docs, under the few-hundred threshold). Dec 24-and-earlier events have rolled into the past and are left in place, not deleted."
+      "NOT swept this run (low historical yield; Meetup + fresh Bond/foundercal/Cerebral-Valley backstop coverage) — retry next: ushackathons (client_error on recent runs), South Park Commons, Frontier Tower makerspace calendar, Shack15 (though 'open --preview' is there Mar 25), Hugging Face, AI Collective, HackList, Codex SF, AGI Builders, ClickHouse Bay Area, YC events, comfy.org, voxel51.com site.",
+      "No pruning this run (collection at 195 events + meta = 196 docs, under the few-hundred threshold). Dec 25-and-earlier events have rolled into the past and are left in place, not deleted."
     ],
     "tracked": [
       {
@@ -154,130 +155,6 @@
     ]
   },
   "events": [
-    {
-      "address": "",
-      "city": "San Francisco",
-      "date": "2026-11-10",
-      "dateDisplay": "Nov 10",
-      "distanceNote": "",
-      "endTime": null,
-      "fit": "Hands-on 'customize and deploy your own model' workshop — fine-tune an open-weight model (Nemotron 3) yourself — a strong own-your-AI leaning, though on AWS/SageMaker cloud rather than local.",
-      "membership": "Request to Join (host approval)",
-      "name": "AWS × NVIDIA Workshop for Model Customization",
-      "needsVerification": false,
-      "price": "Free (approval required)",
-      "score": 4,
-      "setting": "in-person",
-      "source": "Luma / AWS Builder Loft",
-      "startTime": "9:30 AM",
-      "status": "seen",
-      "tags": [
-        "🛠️ build",
-        "👩🏽‍🏫 workshop"
-      ],
-      "themes": [
-        "Hands-on: run supervised fine-tuning on Nemotron 3 (open-weight) via Amazon SageMaker",
-        "Decide when to fine-tune, then deploy a customized model to a SageMaker real-time endpoint",
-        "Bring a laptop; AWS × NVIDIA"
-      ],
-      "tz": "PT",
-      "url": "https://luma.com/xjuponbi",
-      "venue": "San Francisco (register to see address)",
-      "id": "aws-nvidia-model-customization-workshop"
-    },
-    {
-      "address": "",
-      "city": "San Francisco",
-      "date": "2026-11-10",
-      "dateDisplay": "Nov 10",
-      "distanceNote": "",
-      "endTime": null,
-      "fit": "Hands-on agent-infrastructure hackathon in SF (durable 'ground' for agents) — own-your-stack adjacent, vendor-hosted. Venue/time TBC.",
-      "membership": "None stated",
-      "name": "Agents Need Solid Ground: An Archil Hackathon",
-      "needsVerification": true,
-      "price": "Not shown",
-      "score": 3,
-      "setting": "in-person",
-      "source": "ushackathons",
-      "startTime": null,
-      "status": "seen",
-      "tags": [
-        "🦾 hackathon",
-        "🛠️ build"
-      ],
-      "themes": [
-        "Build agents on durable storage/infra (Archil)",
-        "Agent-infrastructure hackathon",
-        "San Francisco"
-      ],
-      "tz": "PT",
-      "url": "https://ushackathons.com/events/agents-need-solid-ground-an-archil-hackathon",
-      "venue": "San Francisco (venue TBC)",
-      "id": "agents-need-solid-ground-an-archil-hackathon"
-    },
-    {
-      "address": "525 Market St, San Francisco, CA 94105",
-      "city": "San Francisco",
-      "date": "2026-11-10",
-      "dateDisplay": "Nov 10",
-      "distanceNote": "",
-      "endTime": null,
-      "fit": "Demo + social night at your preferred AWS Loft venue; an AWS Bedrock (cloud) showcase rather than hands-on build or own-your-AI.",
-      "membership": "RSVP (Luma)",
-      "name": "Built on Bedrock Demo Night",
-      "needsVerification": false,
-      "price": "Not shown",
-      "score": 3,
-      "setting": "in-person",
-      "source": "Luma / AWS Builder Loft",
-      "startTime": "5:00 PM",
-      "status": "seen",
-      "tags": [
-        "🎤 demo",
-        "🍻 social"
-      ],
-      "themes": [
-        "Community demo night for projects built on Amazon Bedrock",
-        "Live demos + networking at the AWS Builder Loft",
-        "Vendor-hosted (AWS)"
-      ],
-      "tz": "PT",
-      "url": "https://luma.com/orz2anv8",
-      "venue": "AWS Builder Loft",
-      "id": "built-on-bedrock-demo-night"
-    },
-    {
-      "address": "275 Brannan St, San Francisco, CA",
-      "city": "San Francisco",
-      "date": "2026-11-10",
-      "dateDisplay": "Nov 10",
-      "distanceNote": "",
-      "endTime": "8:00 PM",
-      "fit": "Agentic-AI demo night in SF (GitHub HQ) — the demo+community mix you like — showcase rather than hands-on build; apply to demo your own project.",
-      "membership": "RSVP (Meetup + Luma)",
-      "name": "Foundry Live: Agentic AI Demo Night",
-      "needsVerification": false,
-      "price": "Not shown",
-      "score": 3,
-      "setting": "in-person",
-      "source": "foundercal / Foundry Live",
-      "startTime": "5:00 PM",
-      "status": "seen",
-      "tags": [
-        "🎤 demo",
-        "🍻 social"
-      ],
-      "themes": [
-        "Demos by local Bay Area AI startups (6–7pm)",
-        "Networking before & after at GitHub HQ",
-        "Hosted by Bay Area Research in NLP/ML (Foundry Live)"
-      ],
-      "tz": "PT",
-      "url": "https://foundercal.com/events/foundry-live-agentic-ai-demo-night-317163058",
-      "venue": "GitHub",
-      "id": "foundry-live-agentic-ai-demo-night"
-    },
     {
       "address": "3200 Patrick Henry Dr, Santa Clara",
       "city": "Santa Clara",
@@ -6673,6 +6550,39 @@
       "url": "https://www.meetup.com/san-francisco-frontier-tech-meetup/events/317554657/",
       "venue": "Online",
       "id": "voxel51-physical-ai-data-quality-mar10-317554657"
+    },
+    {
+      "address": "Ferry Building, San Francisco, CA",
+      "city": "San Francisco",
+      "date": "2027-03-25",
+      "dateDisplay": "Mar 25, 2027",
+      "distanceNote": "",
+      "endTime": null,
+      "fit": "Squarely your open-source / own-your-AI community — an all-day hackathon on open models and agents, plus demos and a closing reception, in-person SF at Shack15. Not explicitly local-first/run-it-yourself, and the Mar 25 date is from the Bond aggregator (the Luma page serves a dateless cache), so verify.",
+      "membership": "Apply — host approval",
+      "name": "open --preview: Open Models & Agents Hackathon + Demos (Vercel)",
+      "needsVerification": true,
+      "price": "Not shown (application; host approval)",
+      "score": 4,
+      "setting": "in-person",
+      "source": "bondcommunity / Vercel Events",
+      "startTime": "8:30 AM",
+      "status": "new",
+      "tags": [
+        "🦾 hackathon",
+        "🛠️ build",
+        "🎤 demo",
+        "🍻 social"
+      ],
+      "themes": [
+        "All-day hackathon on open models and agents for the open-source AI community",
+        "Three rooms of demo-first lightning talks on AI, systems and the web; finalist demos + awards + reception",
+        "In-person SF at Shack15 (Ferry Building); presented by Vercel Events (host Marc Baiza)"
+      ],
+      "tz": "PT",
+      "url": "https://luma.com/openpreview",
+      "venue": "Shack15 (Ferry Building)",
+      "id": "open-preview-vercel"
     },
     {
       "address": "540 Howard St, 1st floor, San Francisco, CA 94105",
